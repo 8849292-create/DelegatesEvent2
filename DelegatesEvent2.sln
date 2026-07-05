@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DelegatesEvent2", "DelegatesEvent2.csproj", "{65419EE7-70EB-4C24-907E-1789662A083B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65419EE7-70EB-4C24-907E-1789662A083B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65419EE7-70EB-4C24-907E-1789662A083B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65419EE7-70EB-4C24-907E-1789662A083B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65419EE7-70EB-4C24-907E-1789662A083B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C26F6B2E-B89D-438A-9961-049BD9AEBF13}
+	EndGlobalSection
+EndGlobal
